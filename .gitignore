@@ -1,0 +1,21 @@
+# dependencies / build output
+node_modules/
+dist/
+out/
+
+# logs & OS noise
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# editors
+.vscode/
+.idea/
+
+# local configuration & secrets
+.env
+.env.*
+*.local
+config.local.json

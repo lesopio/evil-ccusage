@@ -1,0 +1,26 @@
+{
+  "name": "evil-ccusage",
+  "version": "1.0.0",
+  "description": "Zero-dependency local dashboard for AI CLI token and cost usage (ccusage + agent databases).",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lesopio/evil-ccusage.git"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node scripts/gen-demo.mjs"
+  },
+  "keywords": [
+    "ccusage",
+    "claude-code",
+    "codex",
+    "token-usage",
+    "cost-tracking",
+    "dashboard",
+    "llm"
+  ]
+}
